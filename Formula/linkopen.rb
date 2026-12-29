@@ -1,8 +1,8 @@
 class Linkopen < Formula
   desc "Turn app links like obsidian:// into https links that stay clickable"
   homepage "https://linkopen.app"
-  url "https://registry.npmjs.org/linkopen/-/linkopen-0.1.0.tgz"
-  sha256 "f91945dbf996bc7bb9e1df49ee11dd8e3196dfd29efa9151d76c3f7453689a22"
+  url "https://registry.npmjs.org/linkopen/-/linkopen-0.1.2.tgz"
+  sha256 "c9d406dd5a8aedd7a9b5fed9e26784293f57d37db13d2db4d4b09102e69a169a"
   license "MIT"
 
   depends_on "node"
